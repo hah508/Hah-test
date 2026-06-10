@@ -1,0 +1,6 @@
+{
+  "name": "Nova",
+  "description": "现代且优雅的软件产品落地首页",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
